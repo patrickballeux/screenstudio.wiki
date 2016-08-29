@@ -1,7 +1,7 @@
 Download the binaries at [http://screenstudio.crombz.com](http://screenstudio.crombz.com)
 Follow me on Twitter: [https://twitter.com/patrickballeux](https://twitter.com/patrickballeux)
 
-<div>
+<div width=100% height=50>
 <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 <!-- Github -->
 <ins class="adsbygoogle"
