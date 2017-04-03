@@ -11,5 +11,3 @@ Videos are available on Youtube and Vid.me at these URLs:
 [![](https://img.youtube.com/vi/jCpmoEgaKnU/0.jpg)](https://www.youtube.com/watch?v=jCpmoEgaKnU)
 [![](https://img.youtube.com/vi/atJkY9DFVCk/0.jpg)](https://www.youtube.com/watch?v=atJkY9DFVCk)
 [![](https://d1wst0behutosd.cloudfront.net/videos/14656590/thumb.jpg?v2r1491172672)](https://vid.me/hB1J)
-
-
