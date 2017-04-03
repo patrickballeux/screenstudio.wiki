@@ -15,5 +15,7 @@ Welcome to the ScreenStudio wiki!
 * [[Remote Control Access]]
 * Basic video effects
 
-**Examples**
-See a few examples that were recorded with ScreenStudio: [Video examples]
+**Examples** 
+
+See a few examples that were recorded with ScreenStudio 
+[[Video_examples]]
