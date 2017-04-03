@@ -17,5 +17,4 @@ Welcome to the ScreenStudio wiki!
 
 **Examples** 
 
-See a few examples that were recorded with ScreenStudio 
-[[Video_examples]]
+See a few [[Video-examples]] that were recorded with ScreenStudio 
