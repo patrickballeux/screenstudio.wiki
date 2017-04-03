@@ -1,6 +1,6 @@
 Welcome to the ScreenStudio wiki!
 
-**Current features**:
+**Features**
 * Capture display screens (multi-displays supported)
 * [[Recording-to-a-video-file]] (FLV, MOV, TS, MP4, GIF) 
 * RMTP Streaming (Twitch, Hitbox, VaugnhLive, Youtube, Ustream, generic)
@@ -15,3 +15,5 @@ Welcome to the ScreenStudio wiki!
 * [[Remote Control Access]]
 * Basic video effects
 
+**Examples**
+See a few examples that were recorded with ScreenStudio: [Video examples]
