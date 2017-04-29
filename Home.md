@@ -14,6 +14,8 @@ Welcome to the ScreenStudio wiki!
 * Transitions and Display Time: [[Sources-Transitions]]
 * [[Remote Control Access]]
 * Basic video effects
+* [[Show Slideshow]]
+* [[Create Thumbnails]]
 
 **Examples** 
 
