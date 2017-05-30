@@ -1,4 +1,4 @@
-ScreenStudio can streaming your desktop or webcam to these services:
+ScreenStudio can stream your desktop or webcam to these services:
 * Youtube
 * Twitch
 * Facebook
